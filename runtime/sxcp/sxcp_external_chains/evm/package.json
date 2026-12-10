@@ -20,13 +20,14 @@
     "@openzeppelin/contracts": "^5.2.0",
     "dotenv": "^16.4.5",
     "esbuild": "^0.28.1",
-    "ws": "^8.21.0"
+    "ws": "^8.23.0"
   },
   "overrides": {
     "adm-zip": "^0.6.1",
     "esbuild": "^0.28.1",
+    "glob": "^14.0.6",
     "undici": "^7.29.0",
-    "ws": "^8.21.0",
+    "ws": "^8.23.0",
     "zod": "4.6.7",
     "@nomicfoundation/hardhat-zod-utils": "3.0.5"
   },
