@@ -6,6 +6,15 @@ This applies to delegated agents and after context compaction. Node management
 must use Portal → dApp Hub → NodeNetwork; a master CLI invoked directly over SSH
 is not that workflow. Preserve the canonical policy's exact retirement scope.
 
+## Testnet 9969 direct initialization
+
+Use the workspace policy's December 2 direct `synergy-keygen` and
+`synergy-genesis` workflows. One authorized configuration supplies internal
+profile/Birth/NIC derivation. Protect the final Genesis authentication and
+use qualified CRR. Separate catalog/Birth/NIC ceremonies, extra root cycles,
+Wallet attestation/dispatch services and Wallet registration dependencies are
+forbidden in pre-Genesis formation.
+
 ## Canonical repository and implementation
 
 The only authoritative Core Protocol checkout is:
